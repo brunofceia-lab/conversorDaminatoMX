@@ -1,0 +1,47 @@
+----------------------------------
+Problema:
+"La empresa pierde dinero en las transacciones internacionales que se realizan de forma manual
+
+------------------------------------
+
+-------------------------------------------
+Algoritmo:
+
+0. Definir el valor actual del Euro y Dolar
+1. Solicitar al usuario el tipo de conversion (Euro a Mex / DOlar a Mex)
+2. Solicitar al usuario el monto a convertir
+3. realizar la conversión utilizando el tipo de cambio correspondiente
+4. Mostrar el resultado de la conversión al usuario.
+
+-------------------------------------------
+
+
+-------------------------------------------
+Pseudocódigo:
+
+Inicio
+
+    # Paso 0  Definir  el valor actual del Euro y Dolar con respecto a MXN
+    Definir  tipo_cambio_eur_a_mxn = 23.70
+    Definir tipo_cambio_usd_a_mxn = 20.75
+
+    # Paso 1 Solicitar al usuario el tipo de conversion (Euro a Mex o Dolar a MEx)
+    Mostrar Mensaje: " Ingrese la moneda de origen para la conversion (EUR/USD): "
+
+
+    # Paso 2 Solicitar la usuario el monto a convertir.
+    Mostrar el mensaje: " Ingrese el monto a convertir "
+
+    #Paso 3: realizar la vonversion utilizando el tipo de cambio correspondiente
+    # Paso4:Mostrar el resultado de la conversión al usuario.
+    
+    Si tipo_conversion == "EUR"
+        Calucar resultado = monto_a_convertir * tipo_cambio_eur_a_mxn
+        Mostrar " El resultado de la conversion EUR a MXN es :", resultado
+    Si no si tipo_conversion == "USD"
+        Calucar resultado = monto_a_convertir * tipo_cambio_usd_a_mxn
+        Mostrar " El resultado de la conversion USD a MXN es :", resultado
+    Sino
+        Mostrar: " No esta diponible este tipo de conversion"
+
+FIN
